@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-11)
 
 <section class="features">
 
@@ -37,6 +37,14 @@ This release closes the following issue:
 
 <details>
 
+-   [`62568ba`](https://github.com/stdlib-js/stdlib/commit/62568ba841890e1edd254ed68c87712a30346283) - **docs:** update examples [(#17333)](https://github.com/stdlib-js/stdlib/pull/17333) _(by stdlib-bot)_
+-   [`5912df8`](https://github.com/stdlib-js/stdlib/commit/5912df8bf62b09496e379dfb505ad3c1ad48fb0c) - **docs:** fix negative zero return annotations in `stats/base/dists/*` [(#17007)](https://github.com/stdlib-js/stdlib/pull/17007) _(by Philipp Burckhardt)_
+-   [`619e10f`](https://github.com/stdlib-js/stdlib/commit/619e10f86813acacefc5467d10e3c6be2bb8d521) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`75382b3`](https://github.com/stdlib-js/stdlib/commit/75382b370f012e8d083292e07a4942eb865f6c0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`9c3df39`](https://github.com/stdlib-js/stdlib/commit/9c3df39b538b735a156713bf842b66e30c9fc353) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`4d61076`](https://github.com/stdlib-js/stdlib/commit/4d610768a05bf0ea858e38e65356e6c713f2a7ab) - **docs:** fix README equations in `stats/base/dists/beta` and `betaprime` [(#16222)](https://github.com/stdlib-js/stdlib/pull/16222) _(by Prashant Kumar Yadav)_
+-   [`688dcb7`](https://github.com/stdlib-js/stdlib/commit/688dcb7ea3df980f1960f29911526de91cd5ee2d) - **refactor:** use `constants/float64/nan` in `stats/base/dists/beta/median` [(#17037)](https://github.com/stdlib-js/stdlib/pull/17037) _(by Chirag Anand)_
+-   [`07c385e`](https://github.com/stdlib-js/stdlib/commit/07c385eae1590d882248563e1a831a254059d4f4) - **refactor:** use `constants/float64/nan` in `stats/base/dists/beta/mode` [(#16975)](https://github.com/stdlib-js/stdlib/pull/16975) _(by Debojit Dey)_
 -   [`a2e9b09`](https://github.com/stdlib-js/stdlib/commit/a2e9b09238a649840b82ee49b4503567a4303ceb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/beta/mean` [(#16357)](https://github.com/stdlib-js/stdlib/pull/16357) _(by RONAK CHAKRAWATI)_
 -   [`72cf0ed`](https://github.com/stdlib-js/stdlib/commit/72cf0edb51bfc20fe9b644fb64de03242f01966d) - **docs:** fix incorrect return annotations [(#15830)](https://github.com/stdlib-js/stdlib/pull/15830) _(by anee3)_
 -   [`159f303`](https://github.com/stdlib-js/stdlib/commit/159f303296f4735557102a6e9cf7c16d46b81c2c) - **test:** migrate `stats/base/dists/beta/pdf` to ULP-based assertions [(#15848)](https://github.com/stdlib-js/stdlib/pull/15848) _(by Athan Reines)_
@@ -79,15 +87,18 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 10 people contributed to this release. Thank you to the following contributors:
+A total of 13 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Chirag Anand
+-   Debojit Dey
 -   Divyanshu
 -   Karan Anand
 -   Lokesh Ranjan
 -   Neeraj Pathak
 -   Om Anand
 -   Philipp Burckhardt
+-   Prashant Kumar Yadav
 -   RONAK CHAKRAWATI
 -   Ujjwal Verma
 -   anee3
